@@ -1,10 +1,14 @@
 #BlueJ class context
-#Wed Nov 04 14:19:19 CST 2026
+#Thu Nov 05 14:10:26 CST 2026
 comment0.target=BankAccount
 comment0.text=\r\n Write a description of class BankAccount here.\r\n\r\n Dr. Miller\r\n 11/4/2026\r\n
 comment1.target=BankAccount()
 comment2.params=accountHolder initialBalance
 comment2.target=BankAccount(java.lang.String, double)
-comment3.params=amount
-comment3.target=boolean withdraw(double)
-numComments=4
+comment3.target=double getBalance()
+comment4.params=amount
+comment4.target=boolean withdraw(double)
+comment5.params=annualRate months
+comment5.target=void applyInterest(double, int)
+comment6.target=java.lang.String toString()
+numComments=7
